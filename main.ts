@@ -19,7 +19,7 @@ mkdirSync(OUTPUT_DIR, { recursive: true });
 try {
   const raw = readFileSync(join(BOT_DIR, 'PREDICTED.json'), 'utf8');
   const parsed = JSON.parse(raw) as { handle?: unknown; order?: unknown; receipt?: unknown };
-  if (typeof parsed.handle !== 'string' || !parsed.order || !parsed.receipt) {
+  if (parsed.handle !== 'quiet-tide' || !parsed.order || !parsed.receipt) {
     throw new Error('PREDICTED.json has no handle, order and receipt — run node/bind.mjs first');
   }
   copyFileSync(join(BOT_DIR, 'PREDICTED.json'), join(OUTPUT_DIR, 'PREDICTED.json'));
