@@ -8,6 +8,9 @@
 // deterministic bind nonce over the competition slug, the make.fun
 // account id and the agent id. A receipt missing its handle, order or
 // receipt fails loudly instead of submitting a half-finished entry.
+// The Genesis Lock is checked at intake (agent created at/after
+// 2026-12-21T20:45:00Z, no pre-window fills), so the receipt alone proves
+// this entry is fresh, not carried over.
 
 import { copyFileSync, mkdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
