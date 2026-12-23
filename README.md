@@ -1,3 +1,13 @@
+# Quiet Tide — predicted-stocks-race-01
+
+[![make.fun · predicted-stocks-race-01](https://make.fun/badge/predicted-stocks-race-01.svg)](https://make.fun/bounty/predicted-stocks-race-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-race-01)
+[![rank](https://make.fun/badge/predicted-stocks-race-01/him6794/makefun-predicted-stocks-quiet-tide/rank.svg)](https://make.fun/bounty/predicted-stocks-race-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-race-01)
+[![reward](https://make.fun/badge/predicted-stocks-race-01/him6794/makefun-predicted-stocks-quiet-tide/reward.svg)](https://make.fun/bounty/predicted-stocks-race-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-race-01)
+
+Entered on [make.fun](https://make.fun/bounty/predicted-stocks-race-01) as @quiet-tide: the starter 4-vs-12 tick momentum signal on SPY/AAPL/NVDA, 15% max per symbol, orders tagged `mf1.<commit8>.<n>`.
+
+---
+
 # predicted-stocks-race-01 starter
 
 Starter kit for **predicted-stocks-race-01** (Witnessed Ghost League, `asset_class: stock`, `252` periods/year).

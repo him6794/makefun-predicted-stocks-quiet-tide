@@ -98,6 +98,11 @@ async function resolveMarketPrice(state, symbol, position) {
   return null;
 }
 
+// Quiet Tide runs the starter signal for the stocks race too: with the
+// NYSE session closed at entry time, a 4-vs-12 tick momentum rule that
+// needs no warm-up beyond a dozen polls and a 15% per-symbol cap is the
+// safe choice for MPPM(gamma=10). Prices come from a Yahoo Finance shim
+// serving the last regular-session close; polls run every 60 s.
 /** Simple short-vs-long moving-average momentum signal with conservative risk sizing for MPPM(gamma=10). */
 function computeSignal(closes) {
   if (closes.length < 12) return 0;
