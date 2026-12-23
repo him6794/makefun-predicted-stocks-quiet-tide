@@ -103,6 +103,11 @@ async function resolveMarketPrice(state, symbol, position) {
 // needs no warm-up beyond a dozen polls and a 15% per-symbol cap is the
 // safe choice for MPPM(gamma=10). Prices come from a Yahoo Finance shim
 // serving the last regular-session close; polls run every 60 s.
+// Quiet Tide runs this starter signal unchanged for the stocks race:
+// with only hours of NYSE session left, a 4-vs-12 tick momentum signal
+// that needs no warm-up beyond a dozen polls is safer than a tuned model,
+// and the 15% per-symbol cap keeps the MPPM variance penalty (gamma = 10)
+// in check. Day orders (tif=day) so nothing carries overnight.
 /** Simple short-vs-long moving-average momentum signal with conservative risk sizing for MPPM(gamma=10). */
 function computeSignal(closes) {
   if (closes.length < 12) return 0;

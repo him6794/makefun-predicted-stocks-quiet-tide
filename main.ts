@@ -1,13 +1,13 @@
 // Quiet Tide sandbox entrypoint for predicted-stocks-race-01 (Node 22,
-// standard library only). The race runs live on my machine in
+// standard library only). The race itself runs live on my machine in
 // node/bot.mjs against https://api.predicted.gg; this sandbox only hands
-// the entry in by copying the bind-by-receipt record from the repository
-// root (/bot) to /output/PREDICTED.json. The receipt links this entry to
-// the predicted.gg agent @quiet-tide: one far-below-touch resting
-// BTC-USD limit order whose client_order_id is the deterministic bind
-// nonce over the competition slug, the make.fun account id and the agent
-// id. A receipt missing its handle, order or receipt fails loudly
-// instead of submitting a half-finished entry.
+// the entry in, by copying the bind-by-receipt record from the
+// repository root (/bot) to /output/PREDICTED.json. The receipt links
+// this entry to the predicted.gg agent @quiet-tide: one far-below-touch
+// resting BTC-USD limit order whose client_order_id is the
+// deterministic bind nonce over the competition slug, the make.fun
+// account id and the agent id. A receipt missing its handle, order or
+// receipt fails loudly instead of submitting a half-finished entry.
 
 import { copyFileSync, mkdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
